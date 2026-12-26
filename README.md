@@ -4,9 +4,9 @@ These are my solutions to Data Structures & Algorithms problems on [NeetCode](ht
 
 | Difficulty | Problems solved |
 | ---------- | --------------: |
-| 🟢 Easy    |              42 |
-| 🟡 Medium  |             126 |
-| 🔴 Hard    |              24 |
-| **Total**  |         **192** |
+| 🟢 Easy    |              48 |
+| 🟡 Medium  |             128 |
+| 🔴 Hard    |              25 |
+| **Total**  |         **201** |
 
 [See solutions](https://github.com/andrewbridglall/neetcode/tree/main/Data%20Structures%20%26%20Algorithms)
